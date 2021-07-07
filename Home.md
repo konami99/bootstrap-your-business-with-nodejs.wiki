@@ -6,5 +6,5 @@ How to run this project:
 3. Run CI
 
 ToDo:
-1. Master pipeline
+1. Master pipeline (`.env.production`)
 2. Redis Frontend (ElasticBeanstalk environment group?) https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environment-mgmt-compose.html
