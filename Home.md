@@ -7,4 +7,4 @@ How to run this project:
 
 ToDo:
 1. Master pipeline
-2. Redis Frontend (ElasticBeanstalk environment group?)
+2. Redis Frontend (ElasticBeanstalk environment group?) https://docs.aws.amazon.com/elasticbeanstalk/latest/dg/environment-mgmt-compose.html
